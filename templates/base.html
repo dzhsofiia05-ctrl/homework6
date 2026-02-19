@@ -1,0 +1,11 @@
+<h1>Обо мне</h1>
+
+{% if info %}
+    <p>Имя: {{ info.name }}</p>
+    <p>Профессия: {{ info.profession }}</p>
+    <p>Возраст: {{ info.age }}</p>
+
+    <img src="{{ info.photo.url }}" width="200">
+{% else %}
+    <p>Нет данных</p>
+{% endif %}
